@@ -733,6 +733,15 @@ h3 a {
   margin: 1.4rem 0 2.6rem;
 }
 
+/* lone card on the last row: centre it */
+@media (min-width: 768px) {
+  .work-grid .holo:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 0.6rem);
+  }
+}
+
 .holo {
   position: relative;
   display: block;
